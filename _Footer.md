@@ -1,1 +1,1 @@
-Copyright © 2024 Wasmland
+Copyright &copy; 2024 Wasmland
